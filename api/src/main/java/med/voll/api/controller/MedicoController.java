@@ -5,14 +5,16 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import med.voll.api.medico.dadosCadastroMedico;
+
 @RestController
 @RequestMapping("/medicos")
 public class MedicoController {
 
     @PostMapping
-    public void cadastroMedico(@RequestBody String Json) {
+    public void cadastroMedico(@RequestBody dadosCadastroMedico dados) {
         
-        System.out.println(Json);
+        System.out.println(dados);
 
     }
 
